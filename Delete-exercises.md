@@ -1,0 +1,1 @@
+[[https://github.com/clloret/speaking-practice/blob/master/tutorials/delete-exercises.gif|alt=delete-exercises]]
