@@ -1,0 +1,1 @@
+[[https://github.com/clloret/speaking-practice/blob/master/tutorials/delete-tags.gif|alt=delete-tags]]
