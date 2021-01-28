@@ -10,6 +10,7 @@
 * [[Edit exercises|Add-exercises]]
 * [[Delete exercises|Delete-exercises]]
 * [[Import exercises|Import-exercises]]
+* [[Export exercises|Export-exercises]]
 * [[View exercise attempts|View-exercise-attempts]]
 * [[Add tags|Add-tags]]
 * [[Edit tags|Edit-tags]]
